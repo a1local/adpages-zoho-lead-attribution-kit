@@ -1,0 +1,410 @@
+{
+  "kit": "adpages-zoho-lead-attribution-kit",
+  "version": "0.1.0",
+  "platform": "zoho-crm",
+  "manualUseOnly": true,
+  "disclaimer": "Local preview only. This kit does not call Zoho CRM, create leads, or write deal data.",
+  "client": "Perth Plumbing Co",
+  "formName": "Emergency Plumbing Zoho Form",
+  "leadTitle": "Emergency plumber enquiry - Subiaco",
+  "targetPlan": {
+    "leadOwner": "Intake team",
+    "assignmentRule": "Manual review before automation",
+    "pipelineName": "Local Service Leads",
+    "dealStage": "Qualification"
+  },
+  "mappedFields": [
+    {
+      "sourceKey": "lead_title",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Lead Title",
+      "plannedFieldApiName": "manual_lead_title",
+      "type": "identity",
+      "value": "Emergency plumber enquiry - Subiaco",
+      "required": true,
+      "purpose": "Create a readable lead title for intake review."
+    },
+    {
+      "sourceKey": "first_name",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "First Name",
+      "plannedFieldApiName": "native_first_name",
+      "type": "identity",
+      "value": "Sam",
+      "required": false,
+      "purpose": "Populate the native lead first-name field when available."
+    },
+    {
+      "sourceKey": "last_name",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Last Name",
+      "plannedFieldApiName": "native_last_name",
+      "type": "identity",
+      "value": "Example",
+      "required": true,
+      "purpose": "Satisfy Zoho lead identity requirements."
+    },
+    {
+      "sourceKey": "company_name",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Company",
+      "plannedFieldApiName": "native_company",
+      "type": "identity",
+      "value": "Example Household",
+      "required": true,
+      "purpose": "Satisfy Zoho lead company requirements for household or business enquiries."
+    },
+    {
+      "sourceKey": "phone",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Phone",
+      "plannedFieldApiName": "native_phone",
+      "type": "identity",
+      "value": "+61 400 000 123",
+      "required": true,
+      "purpose": "Enable prompt sales follow-up."
+    },
+    {
+      "sourceKey": "email",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Email",
+      "plannedFieldApiName": "native_email",
+      "type": "identity",
+      "value": "sam@example.test",
+      "required": false,
+      "purpose": "Support non-phone follow-up."
+    },
+    {
+      "sourceKey": "lead_owner",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Lead Owner",
+      "plannedFieldApiName": "manual_lead_owner",
+      "type": "review",
+      "value": "Intake team",
+      "required": false,
+      "purpose": "Record the intended owner before enabling assignment rules."
+    },
+    {
+      "sourceKey": "account_name",
+      "targetObject": "account",
+      "zohoModule": "Accounts",
+      "zohoFieldLabel": "Account Name",
+      "plannedFieldApiName": "native_account_name",
+      "type": "identity",
+      "value": "Example Household",
+      "required": false,
+      "purpose": "Attach an account label when the lead is converted."
+    },
+    {
+      "sourceKey": "contact_name",
+      "targetObject": "contact",
+      "zohoModule": "Contacts",
+      "zohoFieldLabel": "Contact Name",
+      "plannedFieldApiName": "native_contact_name",
+      "type": "identity",
+      "value": "Sam Example",
+      "required": true,
+      "purpose": "Carry the customer name into contact review."
+    },
+    {
+      "sourceKey": "deal_name",
+      "targetObject": "deal",
+      "zohoModule": "Deals",
+      "zohoFieldLabel": "Deal Name",
+      "plannedFieldApiName": "native_deal_name",
+      "type": "qualification",
+      "value": "Emergency plumber enquiry - Subiaco",
+      "required": true,
+      "purpose": "Prepare a readable deal name if the lead is converted."
+    },
+    {
+      "sourceKey": "deal_stage",
+      "targetObject": "deal",
+      "zohoModule": "Deals",
+      "zohoFieldLabel": "Stage",
+      "plannedFieldApiName": "native_stage",
+      "type": "qualification",
+      "value": "Qualification",
+      "required": false,
+      "purpose": "Record the intended first deal stage for review."
+    },
+    {
+      "sourceKey": "estimated_value",
+      "targetObject": "deal",
+      "zohoModule": "Deals",
+      "zohoFieldLabel": "Amount",
+      "plannedFieldApiName": "native_amount",
+      "type": "qualification",
+      "value": "650",
+      "required": false,
+      "purpose": "Provide an early value estimate for reporting."
+    },
+    {
+      "sourceKey": "service_requested",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Service Requested",
+      "plannedFieldApiName": "manual_service_requested",
+      "type": "qualification",
+      "value": "Blocked drain",
+      "required": true,
+      "purpose": "Show the service intent on the lead."
+    },
+    {
+      "sourceKey": "service_area",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Service Area",
+      "plannedFieldApiName": "manual_service_area",
+      "type": "qualification",
+      "value": "Subiaco WA",
+      "required": true,
+      "purpose": "Confirm whether the lead is in the served area."
+    },
+    {
+      "sourceKey": "urgency",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Urgency",
+      "plannedFieldApiName": "manual_urgency",
+      "type": "qualification",
+      "value": "same_day",
+      "required": false,
+      "purpose": "Guide response speed and assignment."
+    },
+    {
+      "sourceKey": "form_message",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "Form Message",
+      "plannedFieldApiName": "manual_form_message",
+      "type": "qualification",
+      "value": "Toilet is backing up and we need help today.",
+      "required": false,
+      "purpose": "Preserve the customer's original request for human review."
+    },
+    {
+      "sourceKey": "utm_source",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "AdPages UTM Source",
+      "plannedFieldApiName": "manual_utm_source",
+      "type": "attribution",
+      "value": "google",
+      "required": true,
+      "purpose": "Identify the campaign source."
+    },
+    {
+      "sourceKey": "utm_medium",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "AdPages UTM Medium",
+      "plannedFieldApiName": "manual_utm_medium",
+      "type": "attribution",
+      "value": "cpc",
+      "required": true,
+      "purpose": "Identify the channel medium."
+    },
+    {
+      "sourceKey": "utm_campaign",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "AdPages UTM Campaign",
+      "plannedFieldApiName": "manual_utm_campaign",
+      "type": "attribution",
+      "value": "emergency-plumber-perth",
+      "required": false,
+      "purpose": "Attribute the lead to the campaign."
+    },
+    {
+      "sourceKey": "utm_term",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "AdPages UTM Term",
+      "plannedFieldApiName": "manual_utm_term",
+      "type": "attribution",
+      "value": "blocked drain",
+      "required": false,
+      "purpose": "Carry keyword or audience intent."
+    },
+    {
+      "sourceKey": "utm_content",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "AdPages UTM Content",
+      "plannedFieldApiName": "manual_utm_content",
+      "type": "attribution",
+      "value": "call-ad",
+      "required": false,
+      "purpose": "Differentiate creative or call-to-action variants."
+    },
+    {
+      "sourceKey": "landing_page_url",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "AdPages Landing Page URL",
+      "plannedFieldApiName": "manual_landing_page_url",
+      "type": "attribution",
+      "value": "https://perthplumbing.example/emergency-plumber?utm_source=google&utm_medium=cpc&utm_campaign=emergency-plumber-perth&utm_term=blocked%20drain&utm_content=call-ad&gclid=test-gclid-123",
+      "required": true,
+      "purpose": "Show the source landing page that produced the lead."
+    },
+    {
+      "sourceKey": "referrer_url",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "AdPages Referrer URL",
+      "plannedFieldApiName": "manual_referrer_url",
+      "type": "attribution",
+      "value": "https://www.google.com/",
+      "required": false,
+      "purpose": "Preserve the previous page where available."
+    },
+    {
+      "sourceKey": "click_id",
+      "targetObject": "lead",
+      "zohoModule": "Leads",
+      "zohoFieldLabel": "AdPages Click ID",
+      "plannedFieldApiName": "manual_click_id",
+      "type": "attribution",
+      "value": "test-gclid-123",
+      "required": false,
+      "purpose": "Carry ad click identifiers for manual reconciliation."
+    },
+    {
+      "sourceKey": "source_summary",
+      "targetObject": "deal",
+      "zohoModule": "Deals",
+      "zohoFieldLabel": "AdPages Source Summary",
+      "plannedFieldApiName": "manual_source_summary",
+      "type": "review",
+      "value": "google / cpc / emergency-plumber-perth",
+      "required": false,
+      "purpose": "Give sales a compact campaign summary."
+    },
+    {
+      "sourceKey": "lead_quality_score",
+      "targetObject": "deal",
+      "zohoModule": "Deals",
+      "zohoFieldLabel": "AdPages Lead Quality Score",
+      "plannedFieldApiName": "manual_lead_quality_score",
+      "type": "review",
+      "value": "86",
+      "required": false,
+      "purpose": "Provide a planning score for human review."
+    },
+    {
+      "sourceKey": "lead_quality_notes",
+      "targetObject": "deal",
+      "zohoModule": "Deals",
+      "zohoFieldLabel": "AdPages Lead Quality Notes",
+      "plannedFieldApiName": "manual_lead_quality_notes",
+      "type": "review",
+      "value": "Strong local-service lead: same-day urgency, phone supplied, service supplied, campaign source present.",
+      "required": false,
+      "purpose": "Explain why the lead should be followed up or reviewed."
+    },
+    {
+      "sourceKey": "next_review_action",
+      "targetObject": "deal",
+      "zohoModule": "Deals",
+      "zohoFieldLabel": "AdPages Next Review Action",
+      "plannedFieldApiName": "manual_next_review_action",
+      "type": "review",
+      "value": "Call within 5 minutes, confirm service area, and mark campaign values verified.",
+      "required": false,
+      "purpose": "Give the reviewer a suggested next action without automating assignment."
+    }
+  ],
+  "fieldValues": {
+    "manual_lead_title": "Emergency plumber enquiry - Subiaco",
+    "native_first_name": "Sam",
+    "native_last_name": "Example",
+    "native_company": "Example Household",
+    "native_phone": "+61 400 000 123",
+    "native_email": "sam@example.test",
+    "manual_lead_owner": "Intake team",
+    "native_account_name": "Example Household",
+    "native_contact_name": "Sam Example",
+    "native_deal_name": "Emergency plumber enquiry - Subiaco",
+    "native_stage": "Qualification",
+    "native_amount": "650",
+    "manual_service_requested": "Blocked drain",
+    "manual_service_area": "Subiaco WA",
+    "manual_urgency": "same_day",
+    "manual_form_message": "Toilet is backing up and we need help today.",
+    "manual_utm_source": "google",
+    "manual_utm_medium": "cpc",
+    "manual_utm_campaign": "emergency-plumber-perth",
+    "manual_utm_term": "blocked drain",
+    "manual_utm_content": "call-ad",
+    "manual_landing_page_url": "https://perthplumbing.example/emergency-plumber?utm_source=google&utm_medium=cpc&utm_campaign=emergency-plumber-perth&utm_term=blocked%20drain&utm_content=call-ad&gclid=test-gclid-123",
+    "manual_referrer_url": "https://www.google.com/",
+    "manual_click_id": "test-gclid-123",
+    "manual_source_summary": "google / cpc / emergency-plumber-perth",
+    "manual_lead_quality_score": "86",
+    "manual_lead_quality_notes": "Strong local-service lead: same-day urgency, phone supplied, service supplied, campaign source present.",
+    "manual_next_review_action": "Call within 5 minutes, confirm service area, and mark campaign values verified."
+  },
+  "leadQuality": {
+    "score": "86",
+    "rating": "strong",
+    "notes": "Strong local-service lead: same-day urgency, phone supplied, service supplied, campaign source present.",
+    "requiresHumanReview": true
+  },
+  "qualityChecklist": [
+    {
+      "check": "Zoho lead identity",
+      "status": "pass",
+      "note": "Last name and company fallback are present."
+    },
+    {
+      "check": "Contact path",
+      "status": "pass",
+      "note": "Phone or email supplied."
+    },
+    {
+      "check": "Campaign attribution",
+      "status": "pass",
+      "note": "UTM source, medium, and campaign are present."
+    },
+    {
+      "check": "Landing page context",
+      "status": "pass",
+      "note": "Landing-page URL is present and uses HTTPS."
+    },
+    {
+      "check": "Service fit",
+      "status": "pass",
+      "note": "Service and location are present."
+    },
+    {
+      "check": "Urgency",
+      "status": "pass",
+      "note": "Lead indicates urgent or same-day intent."
+    },
+    {
+      "check": "Estimated value",
+      "status": "review",
+      "note": "Estimated value supplied; confirm before deal reporting."
+    },
+    {
+      "check": "Human QA",
+      "status": "review",
+      "note": "Review mapped fields inside Zoho CRM before using assignment rules or workflow automation."
+    }
+  ],
+  "missingRequired": [],
+  "reviewSteps": [
+    "Create or update Zoho CRM custom fields manually using docs/setup-checklist.md.",
+    "Create a test lead from the source form and compare each mapped value against this preview.",
+    "Review lead-quality checklist before enabling assignment rules, workflows, or reporting."
+  ]
+}
