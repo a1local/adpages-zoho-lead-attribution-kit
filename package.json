@@ -1,0 +1,11 @@
+{
+  "name": "@adpages/zoho-lead-attribution-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-only Zoho CRM lead attribution mapping and lead-quality checklist resource kit.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  }
+}
